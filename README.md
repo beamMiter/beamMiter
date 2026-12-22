@@ -1,7 +1,7 @@
 <div style="overflow-x:auto; -webkit-overflow-scrolling:touch;">
   <p align="center">
     <img src="assets/adam-center-typing.gif" width="100%">
-  </p>
+  </p
 
 <p align="center">
   <img src="./github-metrics.svg?v=20" width="75%" alt="Metrics">
